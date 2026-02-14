@@ -1,0 +1,77 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.calculator {
+    background-color: #fff;
+
+    padding: 30px 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+    width: 350px;
+}
+
+#display {
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 15px;
+
+    border-radius: 6px;
+
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+
+    text-align: right;
+}
+
+
+/* THIS FIXES VERTICAL CALCULATOR LAYOUT */
+.buttons {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+}
+
+button {
+
+    padding: 10px;
+
+    background-color: #007BFF;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+button:hover {
+
+    background-color: #0056b3;
+}
+
+.zero {
+
+    grid-column: span 2;
+}
